@@ -1,0 +1,13 @@
+
+services:
+  udhaarsaathi:
+    build: .
+    container_name: udhaarsaathi-app
+    ports:
+      - "8501:8501"
+    environment:
+      SARVAM_API_KEY: ${SARVAM_API_KEY:-}
+      DATABASE_PATH: /app/data/udhaar.db
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
