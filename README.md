@@ -21,6 +21,16 @@ UdhaarSaathi aims to make digital credit management simpler through voice-first 
 - Use Hindi voice input through Sarvam AI speech recognition.
 - Store transactions locally using SQLite.
 
+## 🚀 Live Demo
+
+**Try UdhaarSaathi online:**
+
+👉 **[Open UdhaarSaathi – Live Application](https://udhaarsaathi-sadgqfhzdvpufvb6whdtyp.streamlit.app/)**
+
+The application is publicly accessible. Open the link and explore the customer ledger, udhaar entries, repayments, and dashboard.
+
+> Note: Voice functionality requires a valid Sarvam AI API key and may depend on service availability.
+
 ## Technology Stack
 
 | Component | Technology |
