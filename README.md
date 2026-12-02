@@ -1,4 +1,4 @@
-# UdhaarSaathi – Your Voice. Your Hisab. Your Trust.
+## UdhaarSaathi – Your Voice. Your Hisab. Your Trust.
 
 **A voice-first digital udhaar management system for small Indian shopkeepers.**
 
