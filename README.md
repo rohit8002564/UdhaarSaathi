@@ -1,3 +1,10 @@
+## 📖 Project Overview
+
+Explore the problem statement, solution, implemented features,
+voice-first vision, market approach, and future roadmap.
+
+👉 [Read Project Overview](PROJECT_OVERVIEW.md)
+
 ## UdhaarSaathi – Your Voice. Your Hisab. Your Trust.
 
 **A voice-first digital udhaar management system for small Indian shopkeepers.**
